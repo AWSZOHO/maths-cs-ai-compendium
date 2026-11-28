@@ -1,7 +1,7 @@
 {
   "name": "compendium-mcp",
   "version": "1.0.0",
-  "description": "MCP server for the Maths, CS & AI Compendium",
+  "description": "MCP server for the Cognition Compendium",
   "type": "module",
   "scripts": {
     "start": "[ -d node_modules ] || npm install --silent && tsx src/index.ts",

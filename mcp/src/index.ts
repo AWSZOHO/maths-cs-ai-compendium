@@ -56,7 +56,7 @@ async function getSections(chapterPath: string): Promise<Section[]> {
 }
 
 async function parseLlmsTxt(): Promise<SectionMeta[]> {
-  const content = await readFile(join(ROOT, "llms.txt"), "utf-8");
+  const content = (await readFile(join(ROOT, "llms.txt"), "utf-8")).replace(/\r/g, "");
   const results: SectionMeta[] = [];
   let currentChapter = 0;
   let currentChapterName = "";

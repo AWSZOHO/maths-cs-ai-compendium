@@ -1,10 +1,10 @@
-# Maths, CS & AI Compendium
+# Cognition Compendium
 
-<img src="images/logo.png" alt="Logo" style="border-radius: 30px; width: 100%;">
+<img src="images/logo.png" alt="Cognition Compendium" style="border-radius: 30px; width: 100%;">
 
-**Read online**: [henryndubuaku.github.io/maths-cs-ai-compendium](https://henryndubuaku.github.io/maths-cs-ai-compendium/)
+**Read online**: [henryndubuaku.github.io/cognition-compendium](https://henryndubuaku.github.io/cognition-compendium/)
 
-<a href="https://trendshift.io/repositories/21344?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-21344" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/21344" alt="HenryNdubuaku%2Fmaths-cs-ai-compendium | Trendshift" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/21344?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-21344" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/21344" alt="HenryNdubuaku%2Fcognition-compendium | Trendshift" width="250" height="55"/></a>
 
 ## Overview
 Most textbooks bury good ideas under dense notation, skip the intuition, assume you already know half the material, and quickly get outdated in fast-moving fields like AI. This is an open, unconventional textbook covering maths, computing, and artificial intelligence from the ground up. Written for curious practitioners looking to deeply understand the stuff, not just survive an exam/interview. 
@@ -69,10 +69,10 @@ Read the GitHub profile!
 ## Citation
 ```bibtex
 @book{ndubuaku2025compendium,
-  title     = {Maths, CS & AI Compendium},
+  title     = {Cognition Compendium},
   author    = {Henry Ndubuaku},
   year      = {2026},
   publisher = {GitHub},
-  url       = {https://github.com/HenryNdubuaku/maths-cs-ai-compendium}
+  url       = {https://github.com/HenryNdubuaku/cognition-compendium}
 }
 ```
