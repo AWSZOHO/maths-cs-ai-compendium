@@ -103,7 +103,7 @@ server.registerTool(
   "list_topics",
   {
     description: "List all chapters and sections in the compendium, or filter to a specific chapter",
-    inputSchema: { chapter: z.number().optional().describe("Filter to a specific chapter number (1-25)") },
+    inputSchema: { chapter: z.number().optional().describe("Filter to a specific chapter number (1-26)") },
   },
   async ({ chapter }) => {
     const chapters = await getChapters();
@@ -131,7 +131,7 @@ server.registerTool(
   {
     description: "Read the full content of a specific section from the compendium",
     inputSchema: {
-      chapter: z.number().describe("Chapter number (1-25)"),
+      chapter: z.number().describe("Chapter number (1-26)"),
       section: z.number().describe("Section number (typically 0-7, varies by chapter)"),
     },
   },
@@ -263,7 +263,7 @@ server.registerTool(
     inputSchema: {
       query: z.string().optional().describe("Topic to find examples for, e.g. 'attention mechanism' or 'CUDA kernel'"),
       language: z.string().optional().describe("Filter by programming language, e.g. 'python', 'cpp', 'bash'"),
-      chapter: z.number().optional().describe("Filter to a specific chapter number (1-25)"),
+      chapter: z.number().optional().describe("Filter to a specific chapter number (1-26)"),
     },
   },
   async ({ query, language, chapter }) => {
