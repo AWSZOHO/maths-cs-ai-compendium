@@ -58,7 +58,7 @@
 - [Text Processing](chapter 07 - computational linguistics/02. text processing and classic NLP.md): Tokenisation, TF-IDF, n-grams, NER, POS tagging
 - [Embeddings and Sequence Models](chapter 07 - computational linguistics/03. embeddings and sequence models.md): Word2Vec, GloVe, RNNs, LSTMs, seq2seq
 - [Transformers and LMs](chapter 07 - computational linguistics/04. transformers and language models.md): Self-attention, BERT, GPT, T5, positional encoding
-- [Advanced Text Generation](chapter 07 - computational linguistics/05. advanced text generation.md): MoE, SSMs, Mamba, GQA, MLA, modern LLM architectures, text diffusion
+- [Advanced Text Generation](chapter 07 - computational linguistics/05. advanced text generation.md): Looped and recurrent-depth transformers, latent reasoning, MoE, auxiliary-loss-free routing, MTP, SSMs, Mamba-2 SSD, Gated DeltaNet, TTT/Titans, GQA, MLA, modern LLM architectures, masked text diffusion
 
 ### Chapter 8: Computer Vision
 - [Image Fundamentals](chapter 08 - computer vision/01. image fundamentals.md): Pixels, colour spaces, filtering, edge detection, SIFT, feature extraction
