@@ -43,8 +43,8 @@ import io, base64
 _original_show = plt.show
 def _inline_show(*a, **kw):
     buf = io.BytesIO()
-    plt.savefig(buf, format="png", dpi=100, bbox_inches="tight",
-                facecolor="#1e1e2e", edgecolor="none")
+    plt.savefig(buf, format="png", dpi=110, bbox_inches="tight",
+                facecolor="#ffffff", edgecolor="none")
     buf.seek(0)
     _b64 = base64.b64encode(buf.read()).decode()
     import __main__

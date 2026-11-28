@@ -3,16 +3,16 @@ site_url: "https://henryndubuaku.github.io/cognition-compendium/"
 site_description: "An open, intuition-first textbook covering mathematics, computer science, and artificial intelligence from the ground up."
 site_author: "Henry Ndubuaku"
 repo_url: "https://github.com/HenryNdubuaku/cognition-compendium"
-repo_name: "HenryNdubuaku/cognition-compendium"
+repo_name: "cognition-compendium"
 
 docs_dir: docs
 
 theme:
   name: material
+  font: false
+  favicon: images/favicon.svg
   features:
-    - navigation.tabs
-    - navigation.sections
-    - navigation.expand
+    - navigation.tracking
     - navigation.top
     - navigation.footer
     - search.suggest
@@ -21,12 +21,10 @@ theme:
     - toc.follow
   palette:
     - scheme: default
-      primary: slate
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - scheme: slate
-      primary: slate
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
@@ -60,6 +58,8 @@ extra_javascript:
   - javascripts/pyodide-runner.js
 
 extra_css:
+  - https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap
+  - stylesheets/editorial.css
   - stylesheets/pyodide-runner.css
 
 plugins:
