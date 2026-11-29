@@ -704,6 +704,63 @@ body {
   color: var(--bg);
 }
 
+/* Tabbed code blocks: flat editorial monochrome tabs matching henryndubuaku.fyi */
+.md-typeset .tabbed-set {
+  margin: 0.9rem 0 1.35rem;
+}
+
+.md-typeset .tabbed-labels {
+  box-shadow: inset 0 -1px var(--rule);
+  gap: 0.25rem;
+}
+
+.md-typeset .tabbed-labels::before {
+  background: var(--ink);
+  height: 2px;
+}
+
+.md-typeset .tabbed-labels > label {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  padding: 0;
+  border-radius: 0;
+}
+
+.md-typeset .tabbed-labels > label > a {
+  display: block;
+  padding: 0.48rem 0.75rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.md-typeset .tabbed-labels > label:hover {
+  color: var(--ink);
+}
+
+.md-typeset .tabbed-set > input:first-child:checked ~ .tabbed-labels > :first-child,
+.md-typeset .tabbed-set > input:nth-child(2):checked ~ .tabbed-labels > :nth-child(2),
+.md-typeset .tabbed-set > input:nth-child(3):checked ~ .tabbed-labels > :nth-child(3),
+.md-typeset .tabbed-set > input:nth-child(4):checked ~ .tabbed-labels > :nth-child(4) {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.md-typeset .tabbed-block > .highlight,
+.md-typeset .tabbed-block > .pyodide-wrapper {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.md-typeset .tabbed-block > .highlight pre > code,
+.md-typeset .tabbed-block > .pyodide-wrapper pre > code {
+  border-top: none;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
 /* Horizontal rules */
 .md-typeset hr {
   border-bottom: 1px solid var(--rule);
@@ -744,5 +801,14 @@ body {
   .md-typeset table:not([class]) {
     display: block;
     overflow-x: auto;
+  }
+
+  .md-typeset .tabbed-labels > label {
+    padding: 0;
+    font-size: 0.62rem;
+  }
+
+  .md-typeset .tabbed-labels > label > a {
+    padding: 0.42rem 0.45rem;
   }
 }

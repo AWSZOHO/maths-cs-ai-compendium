@@ -59,7 +59,8 @@
 .pyodide-status {
   color: var(--muted, #6b6a66);
   font-style: italic;
-  white-space: nowrap;
+  white-space: normal;
+  line-height: 1.4;
 }
 
 .pyodide-output[hidden] {

@@ -275,6 +275,10 @@ list(__main__._plot_outputs)
     return [...needed];
   }
 
+  function isPyTorchBlock(code) {
+    return /(?:^|\n)\s*(?:import\s+torch\b|from\s+torch\b)/.test(code);
+  }
+
   function injectButtons() {
     const wrappers = document.querySelectorAll(
       'div.language-python.highlight, div.highlight.language-python'
@@ -286,6 +290,10 @@ list(__main__._plot_outputs)
       if (!pre || !codeEl) return;
       if (wrapper.dataset.pyodideInjected) return;
       wrapper.dataset.pyodideInjected = "true";
+      if (isPyTorchBlock(codeEl.textContent)) {
+        injectLocalNote(wrapper, "PyTorch · run locally or switch to JAX tab to run in browser");
+        return;
+      }
       injectRunUI(wrapper, pre, codeEl);
     });
 
@@ -301,8 +309,23 @@ list(__main__._plot_outputs)
       wrapper.className = "pyodide-wrapper";
       pre.parentNode.insertBefore(wrapper, pre);
       wrapper.appendChild(pre);
+      if (isPyTorchBlock(codeEl.textContent)) {
+        injectLocalNote(wrapper, "PyTorch · run locally or switch to JAX tab to run in browser");
+        return;
+      }
       injectRunUI(wrapper, pre, codeEl);
     });
+  }
+
+  function injectLocalNote(wrapper, text) {
+    wrapper.classList.add("pyodide-wrapper");
+    const toolbar = document.createElement("div");
+    toolbar.className = "pyodide-toolbar";
+    const note = document.createElement("span");
+    note.className = "pyodide-status";
+    note.textContent = text;
+    toolbar.appendChild(note);
+    wrapper.appendChild(toolbar);
   }
 
   function injectRunUI(wrapper, pre, codeEl) {
