@@ -1,10 +1,10 @@
-# Cognition Compendium
+# Intelligent Systems Compendium
 
-<img src="images/logo.png" alt="Cognition Compendium" style="border-radius: 30px; width: 100%;">
+<img src="images/logo.png" alt="Intelligent Systems Compendium" style="border-radius: 30px; width: 100%;">
 
-**Read online**: [henryndubuaku.github.io/cognition-compendium](https://henryndubuaku.github.io/cognition-compendium/)
+**Read online**: [henryndubuaku.github.io/intelligent-systems-compendium](https://henryndubuaku.github.io/intelligent-systems-compendium/)
 
-<a href="https://trendshift.io/repositories/21344?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-21344" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/21344" alt="HenryNdubuaku%2Fcognition-compendium | Trendshift" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/21344?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-21344" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/21344" alt="HenryNdubuaku%2Fintelligent-systems-compendium | Trendshift" width="250" height="55"/></a>
 
 ## Overview
 Most textbooks bury good ideas under dense notation, skip the intuition, assume you already know half the material, and quickly get outdated in fast-moving fields like AI. This is an open, unconventional textbook covering maths, computing, and artificial intelligence from the ground up. Written for curious practitioners looking to deeply understand the stuff, not just survive an exam/interview.
@@ -76,10 +76,10 @@ This worked really well for my friends who were not very confident. In fact, one
 ## Citation
 ```bibtex
 @book{ndubuaku2025compendium,
-  title     = {Cognition Compendium},
+  title     = {Intelligent Systems Compendium},
   author    = {Henry Ndubuaku},
   year      = {2026},
   publisher = {GitHub},
-  url       = {https://github.com/HenryNdubuaku/cognition-compendium}
+  url       = {https://github.com/HenryNdubuaku/intelligent-systems-compendium}
 }
 ```

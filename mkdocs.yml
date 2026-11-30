@@ -1,9 +1,9 @@
-site_name: "Cognition Compendium"
-site_url: "https://henryndubuaku.github.io/cognition-compendium/"
+site_name: "Intelligent Systems Compendium"
+site_url: "https://henryndubuaku.github.io/intelligent-systems-compendium/"
 site_description: "An open, intuition-first textbook covering mathematics, computer science, and artificial intelligence from the ground up."
 site_author: "Henry Ndubuaku"
-repo_url: "https://github.com/HenryNdubuaku/cognition-compendium"
-repo_name: "cognition-compendium"
+repo_url: "https://github.com/HenryNdubuaku/intelligent-systems-compendium"
+repo_name: "intelligent-systems-compendium"
 
 docs_dir: docs
 
@@ -70,7 +70,7 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/HenryNdubuaku/cognition-compendium
+      link: https://github.com/HenryNdubuaku/intelligent-systems-compendium
 
 nav:
   - Home: index.md
