@@ -9,8 +9,6 @@
 ## Overview
 Most textbooks bury good ideas under dense notation, skip the intuition, assume you already know half the material, and quickly get outdated in fast-moving fields like AI. This is an open, unconventional textbook covering maths, computing, and artificial intelligence from the ground up. Written for curious practitioners looking to deeply understand the stuff, not just survive an exam/interview.
 
-Code snippets and take-home exercises across the maths, machine learning, and AI chapters are tabbed in **PyTorch** (default), **JAX** (runnable directly in the browser), and **[Jacobi](https://github.com/HenryNdubuaku/jacobi)** (`cargo add jacobi`) for Rust programmers, an XLA/PJRT-compiled Rust ML framework with PyTorch ergonomics. Systems, algorithms, SIMD, and GPU chapters pair every Python, C/C++, and CUDA C++ listing with idiomatic **Rust** and NVIDIA's official **[CUDA Rust](https://github.com/NVIDIA/cuda-rust)** (`cuda-oxide` and `cutile-rs`).
-
 ## Background
 Over the past years working in AI/ML, I filled notebooks with intuition first, real-world context, no hand-waving explanations of maths, computing and AI concepts. In 2025, a few friends used these notes to prep for interviews at DeepMind, OpenAI, Nvidia etc. They all got in and currently perform well in their roles. Meanwhile I got in Y Combinator last year. So I'm sharing to everyone.
 
@@ -44,34 +42,6 @@ Over the past years working in AI/ML, I filled notebooks with intuition first, r
 | 24 | [BioAI](chapter%2024%20-%20BioAI/01.%20biological%20foundations%20and%20genomics.md) | genomics & long-context DNA models, AlphaFold & ESMFold protein folding, de novo protein design (ProteinMPNN, RFdiffusion), single-cell biology & virtual cells, medical imaging & clinical AI, biosensors & physiological signals | Available |
 | 25 | [Quantum Machine Learning](chapter%2025%20-%20quantum%20machine%20learning/01.%20quantum%20computing%20foundations.md) | qubits, Bloch sphere, entanglement, quantum gates & circuits, variational circuits, parameter-shift gradients, quantum kernels, QCNNs, QCBMs, barren plateaus, NISQ & error correction | Available |
 | 26 | [Neuromorphic Computing](chapter%2026%20-%20neuromorphic%20computing/01.%20event-driven%20computing%20and%20hardware%20bottlenecks.md) | event-driven computing, AER, spiking neural networks, surrogate gradients, e-prop, Loihi/NorthPole/SpiNNaker, memristor crossbars, DVS event cameras, edge neuromorphic systems | Available |
-
-## Foreword
-
-A newborn's brain is a newly initialised neural network, which trains from realworld data and experience into adulthood...until forever. Exceptional understanding of French with the flawless accent implies correct exposure to exceptional French and flawless accent. Similarly, great AI Researchers & engineers with excellent problem-skills imply quality knowledge consumed and exposure rich experience. 
-
-Now Kvashchev's experiment was a long-term Serbian study demonstrating that intensive, three-year training in creative problem-solving can significantly boost intelligence, particularly fluid intelligence, adding 10-15 IQ points. There is such a thing as having a naturally high IQ, similar to how quality weight initialisations yield better training, evidenced by nature-vs-nurture experimental findings. 
-
-However, the only advantage a high-IQ individual really has is the ability to learn/recognise patterns faster. But using a repeated pattern makes any concept absolutely learnable. Charles Darwin was considered a very average, if not below-average, student by his teachers and father. He described himself as not being quick-witted, feeling like a "slow processor" who needed time to soak in data.
-
-Between 3-10yrs, I performed well academically, naturally grasping concepts without ever taking notes or revising. I got a bit cocky between 11-13 and dropped to the bottom half of an 80-student class with this technique. Now between 14-15, I began reading like a normal student, finishing 1st in my final secondary school semester. Early school curriculum works well with natural IQ but real-world talents are powered by quality knowledge consumption and execution intensity. 
-
-In fact, most students who perform well academically are just more studious, but the academic system is designed for fast learners. This compendium provides a rounded and well-connected flow of knowledge to facilitate better learning for the Darwins of the world. You only need elementary maths and basic python programming, everything else is picked up, just read and trust the process! 
-
-## How To Study Better 
-
-First semester at university, I took 17 modules at once, grades were not great for it, so I used a technique:
-
-**Phase 1**: Cumulative reading after classes 
-Read each material after class, before bed. The next lecture, start all over until the current end, then fill knowledge gaps with additional research. This allows your brain to connect the patterns. 
-
-**Phase 2**: Shadow reading before exams 
-Read each slide/note subtitle, close the book, then visualise and write an explanation for that concept. Only re-read what you missed, similar to masked-language modelling in machine learning. After the re-read, ultimately implement the concept in code after. You develop muscle memory for each concept. 
-
-This worked really well for my friends who were not very confident. In fact, one of these friends beat me in advanced engineering mathematics module, where we covered Hessians and Optimisation. She works at a big oil & gas firm today. The willingness of the soul matters more than the body we are working with (Rosenthal experiment).
-
-## Who is Henry Ndubuaku?
-
-[henryndubuaku.fyi](https://henryndubuaku.fyi)
 
 ## Citation
 ```bibtex
